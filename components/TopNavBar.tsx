@@ -31,6 +31,7 @@ export const TopNavBar = () => {
                     <UserButton  />
                 </div>
             </SignedIn>
+            
             <SignedOut>
                 <SignInButton><Button variant="outline">Sign In</Button></SignInButton>
             </SignedOut>
