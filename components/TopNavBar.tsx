@@ -28,7 +28,7 @@ export const TopNavBar = () => {
             <SignedIn>
                 <div className="flex gap-2">
                     <Link href="/tickets"><Button variant="outline">Tickets</Button></Link>
-                    <UserButton />
+                    <UserButton  />
                 </div>
             </SignedIn>
             <SignedOut>
